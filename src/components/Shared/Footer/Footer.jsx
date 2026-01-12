@@ -87,13 +87,13 @@ const Footer = () => {
             <h3 className="text-lg font-semibold mb-3">Follow Us</h3>
             <div className="flex items-center gap-4">
               <a
-                href="#"
+                href="https://www.facebook.com/siham.binta.77"
                 className="w-9 h-9 flex items-center justify-center rounded-full bg-neutral-focus hover:bg-primary transition"
               >
                 <FaFacebookF />
               </a>
               <a
-                href="https://github.com/"
+                href="https://github.com/Sihambintahabib-ux"
                 target="_blank"
                 rel="noreferrer"
                 className="w-9 h-9 flex items-center justify-center rounded-full bg-neutral-focus hover:bg-primary transition"
@@ -101,7 +101,7 @@ const Footer = () => {
                 <FaGithub />
               </a>
               <a
-                href="https://linkedin.com/"
+                href="https://www.linkedin.com/in/siham-binta-habib"
                 target="_blank"
                 rel="noreferrer"
                 className="w-9 h-9 flex items-center justify-center rounded-full bg-neutral-focus hover:bg-primary transition"
